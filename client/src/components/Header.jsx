@@ -1,9 +1,22 @@
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink, useNavigate } from "react-router-dom";
+import { apiFetch } from "../api.js";
 import { useAuth } from "../context/auth.js";
 import "./Header.css";
 
 function Header() {
-  const { user, checking } = useAuth();
+  const { user, setUser, checking } = useAuth();
+  const navigate = useNavigate();
+
+  // ends the session on the server, then clears the user here
+  const handleLogout = async () => {
+    try {
+      await apiFetch("/logout", { method: "POST" });
+    } finally {
+      // runs even if the request fails, so the header never gets stuck logged in
+      setUser(null);
+      navigate("/");
+    }
+  };
 
   return (
     <header className="header">
@@ -26,7 +39,16 @@ function Header() {
         {/* waits for the /auth/me check so logged in users don't see Log in flash first */}
         {!checking &&
           (user ? (
-            <span className="header__user">{user.username}</span>
+            <>
+              <span className="header__user">{user.username}</span>
+              <button
+                type="button"
+                className="button button--secondary"
+                onClick={handleLogout}
+              >
+                Log out
+              </button>
+            </>
           ) : (
             <>
               <NavLink to="/login">Log in</NavLink>
