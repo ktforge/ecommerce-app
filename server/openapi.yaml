@@ -202,6 +202,20 @@ paths:
           description: Email already taken
 
   /cart:
+    get:
+      tags: [Cart]
+      summary: Get your cart, empty with a null id if you haven't made one
+      security:
+        - cookieAuth: []
+      responses:
+        "200":
+          description: Your cart with items and total
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Cart"
+        "401":
+          description: Not logged in
     post:
       tags: [Cart]
       summary: Create your cart, or get it back if you already have one
@@ -278,6 +292,73 @@ paths:
           description: Cart or product not found
         "409":
           description: Not enough stock
+  /cart/{cartId}/items/{productId}:
+    # shared by put and delete below
+    parameters:
+      - name: cartId
+        in: path
+        required: true
+        schema:
+          type: integer
+          example: 1
+      - name: productId
+        in: path
+        required: true
+        schema:
+          type: integer
+          example: 3
+    put:
+      tags: [Cart]
+      summary: Change how many of a product are in the cart
+      security:
+        - cookieAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [quantity]
+              properties:
+                quantity:
+                  type: integer
+                  minimum: 1
+                  example: 2
+      responses:
+        "200":
+          description: The updated cart
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Cart"
+        "400":
+          description: Quantity under 1
+        "401":
+          description: Not logged in
+        "403":
+          description: Not your cart
+        "404":
+          description: Cart or item not found
+        "409":
+          description: Not enough stock
+    delete:
+      tags: [Cart]
+      summary: Remove a product from the cart
+      security:
+        - cookieAuth: []
+      responses:
+        "200":
+          description: The updated cart
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Cart"
+        "401":
+          description: Not logged in
+        "403":
+          description: Not your cart
+        "404":
+          description: Cart or item not found
   /cart/{cartId}/checkout:
     post:
       tags: [Cart]

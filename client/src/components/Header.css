@@ -71,3 +71,20 @@
   border-radius: 50%;
   background: var(--accent-light);
 }
+
+.header__cart {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* purple bubble with the number of items */
+.header__count {
+  min-width: 20px;
+  padding: 2px 6px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 12px;
+  text-align: center;
+}

@@ -7,7 +7,7 @@ const router = express.Router();
 // builds the full cart the contract describes: items, line totals, and a total
 async function getCartWithItems(cart) {
   const { rows: items } = await db.query(
-    `SELECT ci.product_id, p.name, p.price, ci.quantity, p.price * ci.quantity AS line_total
+    `SELECT ci.product_id, p.name, p.price, p.image_url, p.stock, ci.quantity, p.price * ci.quantity AS line_total
      FROM cart_items ci
      JOIN products p ON p.id = ci.product_id
      WHERE ci.cart_id = $1
@@ -35,6 +35,17 @@ router.post("/", async (req, res) => {
     [req.user.id],
   );
   res.status(201).json(await getCartWithItems(rows[0]));
+});
+
+// GET /cart: your cart without needing its id, empty if you haven't made one yet
+router.get("/", async (req, res) => {
+  const { rows } = await db.query("SELECT * FROM carts WHERE user_id = $1", [
+    req.user.id,
+  ]);
+  if (rows.length === 0) {
+    return res.json({ id: null, user_id: req.user.id, items: [], total: 0 });
+  }
+  res.json(await getCartWithItems(rows[0]));
 });
 
 // runs before any :cartId route: the cart has to exist and belong to you
@@ -107,6 +118,58 @@ router.post("/:cartId", async (req, res) => {
     [req.cart.id, productId, quantity],
   );
 
+  res.json(await getCartWithItems(req.cart));
+});
+
+// PUT /cart/1/items/3 with { quantity }: sets the amount instead of adding to it
+router.put("/:cartId/items/:productId", async (req, res) => {
+  const { productId } = req.params;
+  const { quantity } = req.body;
+
+  if (!/^\d+$/.test(productId)) {
+    return res.status(404).json({ error: "That item isn't in your cart" });
+  }
+  if (!Number.isInteger(quantity) || quantity < 1) {
+    return res.status(400).json({ error: "quantity must be at least 1" });
+  }
+
+  const { rows } = await db.query(
+    `SELECT p.stock
+     FROM cart_items ci
+     JOIN products p ON p.id = ci.product_id
+     WHERE ci.cart_id = $1 AND ci.product_id = $2`,
+    [req.cart.id, productId],
+  );
+  if (rows.length === 0) {
+    return res.status(404).json({ error: "That item isn't in your cart" });
+  }
+  if (quantity > rows[0].stock) {
+    return res.status(409).json({ error: "Not enough stock" });
+  }
+
+  await db.query(
+    "UPDATE cart_items SET quantity = $1 WHERE cart_id = $2 AND product_id = $3",
+    [quantity, req.cart.id, productId],
+  );
+  res.json(await getCartWithItems(req.cart));
+});
+
+// DELETE /cart/1/items/3: takes the product out of the cart
+router.delete("/:cartId/items/:productId", async (req, res) => {
+  const { productId } = req.params;
+
+  if (!/^\d+$/.test(productId)) {
+    return res.status(404).json({ error: "That item isn't in your cart" });
+  }
+
+  const result = await db.query(
+    "DELETE FROM cart_items WHERE cart_id = $1 AND product_id = $2",
+    [req.cart.id, productId],
+  );
+  // rowCount is how many rows the delete actually removed
+  if (result.rowCount === 0) {
+    return res.status(404).json({ error: "That item isn't in your cart" });
+  }
   res.json(await getCartWithItems(req.cart));
 });
 

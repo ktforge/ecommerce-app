@@ -1,10 +1,12 @@
 import { Link, NavLink, useNavigate } from "react-router-dom";
 import { apiFetch } from "../api.js";
 import { useAuth } from "../context/auth.js";
+import { useCart } from "../context/cart.js";
 import "./Header.css";
 
 function Header() {
   const { user, setUser, checking } = useAuth();
+  const { count } = useCart();
   const navigate = useNavigate();
 
   // ends the session on the server, then clears the user here
@@ -35,7 +37,11 @@ function Header() {
       </nav>
 
       <div className="header__actions">
-        <NavLink to="/cart">Cart</NavLink>
+        <NavLink to="/cart" className="header__cart">
+          Cart
+          {/* only shows once something is in the cart */}
+          {count > 0 && <span className="header__count">{count}</span>}
+        </NavLink>
         {/* waits for the /auth/me check so logged in users don't see Log in flash first */}
         {!checking &&
           (user ? (

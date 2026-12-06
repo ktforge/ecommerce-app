@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import { apiFetch } from "../api.js";
 import { useAuth } from "../context/auth.js";
+import { useCart } from "../context/cart.js";
 import { formatPrice } from "../utils/format.js";
 import "./ProductDetail.css";
 
@@ -9,6 +10,7 @@ function ProductDetail() {
   // the :id part of /products/:id
   const { id } = useParams();
   const { user } = useAuth();
+  const { addItem } = useCart();
   const navigate = useNavigate();
   const location = useLocation();
 
@@ -44,12 +46,8 @@ function ProductDetail() {
     setAdding(true);
     setMessage(null);
     try {
-      // makes the cart the first time, or hands back the one they already have
-      const cart = await apiFetch("/cart", { method: "POST" });
-      await apiFetch(`/cart/${cart.id}`, {
-        method: "POST",
-        body: JSON.stringify({ productId: product.id, quantity }),
-      });
+      // shared cart updates, so the header count goes up right away
+      await addItem(product.id, quantity);
       setMessage({ type: "success", text: "Added to cart." });
     } catch (err) {
       // the api says "Not enough stock" if the cart would go over

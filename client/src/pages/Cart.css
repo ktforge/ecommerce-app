@@ -1,0 +1,141 @@
+.cart {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.cart h1 {
+  font-size: 28px;
+}
+
+.cart__items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* picture, name, quantity, and price in one row */
+.cart__item {
+  display: grid;
+  grid-template-columns: 96px 1fr auto 110px;
+  align-items: center;
+  gap: 16px;
+  padding: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.cart__item img {
+  width: 96px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cart__name {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cart__name a {
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.cart__name span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.cart__line {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+/* looks like a link, but it's a button since it changes data */
+.cart__remove {
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--error);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cart__summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 24px 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 16px;
+}
+
+.cart__summary strong {
+  font-size: 22px;
+}
+
+.cart__checkout {
+  display: block;
+  padding: 14px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.cart__continue {
+  display: block;
+  margin-top: 16px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.cart__error {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #fee2e2;
+  color: var(--error);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cart__empty {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.cart__empty p {
+  color: var(--muted);
+}
+
+.cart__loading {
+  max-width: 720px;
+  height: 300px;
+  margin: 0 auto;
+  border-radius: 10px;
+  background: #e5e7eb;
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+/* on phones the picture and name sit above the controls */
+@media (max-width: 600px) {
+  .cart__item {
+    grid-template-columns: 72px 1fr;
+  }
+
+  .cart__item img {
+    width: 72px;
+    height: 54px;
+  }
+}
