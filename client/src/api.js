@@ -1,5 +1,5 @@
 // dev talks to express on port 3000, the live site uses the same address as the page
-const API_URL = import.meta.env.VITE_API_URL || "/api";
+export const API_URL = import.meta.env.VITE_API_URL || "/api";
 
 // wraps fetch so every call sends the session cookie and handles json
 export async function apiFetch(path, options = {}) {

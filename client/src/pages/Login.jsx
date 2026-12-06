@@ -1,6 +1,90 @@
-// filled in for task 5
+import { useState } from "react";
+import { Link, useLocation, useNavigate } from "react-router-dom";
+import { apiFetch, API_URL } from "../api.js";
+import "./AuthForm.css";
+
 function Login() {
-  return <h1>Log in</h1>;
+  const [form, setForm] = useState({ username: "", password: "" });
+  const [error, setError] = useState("");
+  const [loading, setLoading] = useState(false);
+  const navigate = useNavigate();
+  const location = useLocation();
+
+  // protected pages will send people here with the page they wanted (task 13)
+  const from = location.state?.from || "/";
+
+  // same trick as register: input name matches the key in form
+  const handleChange = (e) => {
+    setForm({ ...form, [e.target.name]: e.target.value });
+  };
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    setError("");
+    setLoading(true);
+    try {
+      await apiFetch("/login", {
+        method: "POST",
+        body: JSON.stringify(form),
+      });
+      // replace so the back button doesn't land on the login form again
+      navigate(from, { replace: true });
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  return (
+    <div className="auth">
+      <form className="auth__card" onSubmit={handleSubmit}>
+        <h1>Log in</h1>
+
+        {error && <p className="auth__error">{error}</p>}
+
+        <label>
+          Username
+          <input
+            name="username"
+            value={form.username}
+            onChange={handleChange}
+            autoComplete="username"
+            aria-invalid={Boolean(error)}
+            required
+          />
+        </label>
+
+        <label>
+          Password
+          <input
+            type="password"
+            name="password"
+            value={form.password}
+            onChange={handleChange}
+            autoComplete="current-password"
+            aria-invalid={Boolean(error)}
+            required
+          />
+        </label>
+
+        <button type="submit" className="button auth__submit" disabled={loading}>
+          {loading ? "Logging in..." : "Log in"}
+        </button>
+
+        <div className="auth__divider">or</div>
+
+        {/* a real page change, not fetch, since github sends the browser back with redirects */}
+        <a href={`${API_URL}/auth/github`} className="button auth__github">
+          Continue with GitHub
+        </a>
+
+        <p className="auth__switch">
+          New here? <Link to="/register">Create an account</Link>
+        </p>
+      </form>
+    </div>
+  );
 }
 
 export default Login;
