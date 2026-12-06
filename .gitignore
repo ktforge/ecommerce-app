@@ -1,0 +1,17 @@
+# dependencies, npm install brings these back
+node_modules/
+
+# secrets, never commit these
+.env
+
+# vite build output
+dist/
+build/
+
+# logs and system junk
+*.log
+.DS_Store
+Thumbs.db
+
+# curl cookie files from testing the api
+cookies*.txt
