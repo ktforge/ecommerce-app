@@ -7,7 +7,13 @@ const router = express.Router();
 // GET /orders: just the summaries, newest first
 router.get("/", async (req, res) => {
   const { rows } = await db.query(
-    "SELECT id, total, status, created_at FROM orders WHERE user_id = $1 ORDER BY created_at DESC",
+    `SELECT o.id, o.total, o.status, o.created_at,
+       (SELECT COALESCE(SUM(oi.quantity), 0)::int
+        FROM order_items oi
+        WHERE oi.order_id = o.id) AS item_count
+     FROM orders o
+     WHERE o.user_id = $1
+     ORDER BY o.created_at DESC`,
     [req.user.id],
   );
   res.json(rows);

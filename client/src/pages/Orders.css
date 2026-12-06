@@ -1,0 +1,199 @@
+.orders,
+.order {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.orders h1,
+.order h1 {
+  margin: 0 0 20px;
+  font-size: 28px;
+}
+
+/* the same 5 columns for the header row and every order row */
+.orders__head,
+.orders__row {
+  display: grid;
+  grid-template-columns: 70px 1fr 70px 100px 80px;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+}
+
+.orders__head {
+  border-radius: 8px;
+  background: #f3f4f6;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.orders__list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.orders__row {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.orders__row:hover {
+  border-color: var(--accent);
+}
+
+.orders__id {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.orders__note {
+  font-size: 13px;
+  font-style: italic;
+  color: var(--muted);
+}
+
+/* green for paid, amber for anything still pending */
+.status {
+  justify-self: start;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status--paid {
+  background: #dcfce7;
+  color: var(--success);
+}
+
+.status--pending {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.order__thanks {
+  margin: 0 0 20px;
+  padding: 16px 20px;
+  border-radius: 8px;
+  background: #dcfce7;
+  color: var(--success);
+  font-weight: 700;
+}
+
+.order__title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.order__title h1 {
+  margin: 0;
+}
+
+.order__date {
+  margin: 6px 0 20px;
+  color: var(--muted);
+}
+
+.order__items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.order__item {
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 16px 10px 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.order__item img {
+  width: 64px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.order__item div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.order__item a {
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.order__item span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.order__total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  font-size: 16px;
+}
+
+.order__total strong {
+  font-size: 22px;
+}
+
+.order__back {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.orders__empty {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.orders__empty p {
+  color: var(--muted);
+}
+
+.orders__loading {
+  max-width: 720px;
+  height: 280px;
+  margin: 0 auto;
+  border-radius: 10px;
+  background: #e5e7eb;
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+/* phones: hide the header row and let each order wrap */
+@media (max-width: 600px) {
+  .orders__head {
+    display: none;
+  }
+
+  .orders__row {
+    grid-template-columns: 1fr auto;
+  }
+}

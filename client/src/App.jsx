@@ -8,6 +8,7 @@ import Register from "./pages/Register.jsx";
 import Cart from "./pages/Cart.jsx";
 import Checkout from "./pages/Checkout.jsx";
 import OrderHistory from "./pages/OrderHistory.jsx";
+import OrderDetail from "./pages/OrderDetail.jsx";
 import NotFound from "./pages/NotFound.jsx";
 
 function App() {
@@ -24,6 +25,7 @@ function App() {
           <Route path="/cart" element={<Cart />} />
           <Route path="/checkout" element={<Checkout />} />
           <Route path="/orders" element={<OrderHistory />} />
+          <Route path="/orders/:id" element={<OrderDetail />} />
         </Route>
         {/* anything that didn't match above */}
         <Route path="*" element={<NotFound />} />

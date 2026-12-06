@@ -649,11 +649,14 @@ components:
           example: 99.98
         status:
           type: string
-          example: pending
+          example: paid
         created_at:
           type: string
           format: date-time
           example: "2026-11-29T05:42:51Z"
+        item_count:
+          type: integer
+          example: 3
     OrderItem:
       type: object
       properties:
