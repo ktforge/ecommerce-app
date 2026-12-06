@@ -79,4 +79,19 @@ router.post("/logout", (req, res, next) => {
   });
 });
 
+// sends the browser to github's approve screen
+router.get("/auth/github", passport.authenticate("github"));
+
+// github sends the browser back here with a one time code
+router.get(
+  "/auth/github/callback",
+  passport.authenticate("github", {
+    failureRedirect: `${process.env.CLIENT_URL}/login?error=github`,
+  }),
+  (req, res) => {
+    // logged in, so head back to the react app
+    res.redirect(process.env.CLIENT_URL);
+  },
+);
+
 module.exports = router;

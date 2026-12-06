@@ -1,11 +1,22 @@
 import { useState } from "react";
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import {
+  Link,
+  useLocation,
+  useNavigate,
+  useSearchParams,
+} from "react-router-dom";
 import { apiFetch, API_URL } from "../api.js";
 import "./AuthForm.css";
 
 function Login() {
   const [form, setForm] = useState({ username: "", password: "" });
-  const [error, setError] = useState("");
+  // github sends people back with ?error=github if they cancel or it fails
+  const [searchParams] = useSearchParams();
+  const [error, setError] = useState(
+    searchParams.get("error") === "github"
+      ? "GitHub login didn't go through. Try again."
+      : "",
+  );
   const [loading, setLoading] = useState(false);
   const navigate = useNavigate();
   const location = useLocation();

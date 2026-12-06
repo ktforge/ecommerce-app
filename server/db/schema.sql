@@ -4,9 +4,12 @@ DROP TABLE IF EXISTS order_items, orders, cart_items, carts, products, categorie
 CREATE TABLE users (
   id SERIAL PRIMARY KEY,
   username VARCHAR(50) UNIQUE NOT NULL,
-  email VARCHAR(255) UNIQUE NOT NULL,
-  -- bcrypt hash, never the real password
-  password_hash TEXT NOT NULL,
+  -- can be empty for github users with a private email
+  email VARCHAR(255) UNIQUE,
+  -- bcrypt hash, never the real password. empty for github users
+  password_hash TEXT,
+  -- set when the account was made with github login
+  github_id VARCHAR(50) UNIQUE,
   first_name VARCHAR(50),
   last_name VARCHAR(50),
   created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
