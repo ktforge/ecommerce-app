@@ -83,7 +83,11 @@ function Register() {
         </label>
 
         {/* disabled while waiting so a double click can't send it twice */}
-        <button type="submit" className="button auth__submit" disabled={loading}>
+        <button
+          type="submit"
+          className="button auth__submit"
+          disabled={loading}
+        >
           {loading ? "Creating account..." : "Create account"}
         </button>
 

@@ -1,0 +1,4 @@
+# lock files and build output are made by tools, not by hand
+package-lock.json
+dist/
+*.svg

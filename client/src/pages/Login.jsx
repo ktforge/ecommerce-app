@@ -88,7 +88,11 @@ function Login() {
           />
         </label>
 
-        <button type="submit" className="button auth__submit" disabled={loading}>
+        <button
+          type="submit"
+          className="button auth__submit"
+          disabled={loading}
+        >
           {loading ? "Logging in..." : "Log in"}
         </button>
 

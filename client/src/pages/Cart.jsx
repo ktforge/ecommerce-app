@@ -53,7 +53,9 @@ function Cart() {
               <button
                 type="button"
                 aria-label={`One less ${item.name}`}
-                onClick={() => run(() => updateItem(item.product_id, item.quantity - 1))}
+                onClick={() =>
+                  run(() => updateItem(item.product_id, item.quantity - 1))
+                }
                 disabled={item.quantity <= 1}
               >
                 -
@@ -62,7 +64,9 @@ function Cart() {
               <button
                 type="button"
                 aria-label={`One more ${item.name}`}
-                onClick={() => run(() => updateItem(item.product_id, item.quantity + 1))}
+                onClick={() =>
+                  run(() => updateItem(item.product_id, item.quantity + 1))
+                }
                 disabled={item.quantity >= item.stock}
               >
                 +

@@ -17,7 +17,9 @@ function ProductCard({ product }) {
       <h2 className="product-card__name">{product.name}</h2>
       <p className="product-card__description">{product.description}</p>
       <div className="product-card__footer">
-        <span className="product-card__price">{formatPrice(product.price)}</span>
+        <span className="product-card__price">
+          {formatPrice(product.price)}
+        </span>
         <span className="button button--secondary">View</span>
       </div>
     </Link>

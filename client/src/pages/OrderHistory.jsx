@@ -74,7 +74,9 @@ function OrderHistory() {
         ))}
       </ul>
 
-      <p className="orders__note">Newest first. Click an order to see what's in it.</p>
+      <p className="orders__note">
+        Newest first. Click an order to see what's in it.
+      </p>
     </div>
   );
 }

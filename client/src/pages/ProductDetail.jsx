@@ -94,7 +94,11 @@ function ProductDetail() {
           <h1>{product.name}</h1>
           <p className="product-detail__price">{formatPrice(product.price)}</p>
           <p className="product-detail__description">{product.description}</p>
-          <p className={soldOut ? "product-detail__out" : "product-detail__stock"}>
+          <p
+            className={
+              soldOut ? "product-detail__out" : "product-detail__stock"
+            }
+          >
             {soldOut ? "Sold out" : `In stock: ${product.stock}`}
           </p>
 
@@ -131,7 +135,9 @@ function ProductDetail() {
           </div>
 
           {message && (
-            <p className={`product-detail__message product-detail__message--${message.type}`}>
+            <p
+              className={`product-detail__message product-detail__message--${message.type}`}
+            >
               {message.text}{" "}
               {message.type === "success" && <Link to="/cart">View cart</Link>}
             </p>

@@ -56,16 +56,16 @@ Part One stays as its own repo and keeps its spot under Back-End Projects. This 
 
 ## Pages
 
-| Path | Page | Login needed |
-|---|---|---|
-| `/` | Product list | No |
-| `/products/:id` | Product details | No (Add to cart asks you to log in) |
-| `/register` | Registration | No |
-| `/login` | Login | No |
-| `/cart` | Cart | Yes |
-| `/checkout` | Checkout with Stripe | Yes |
-| `/orders` | Order history | Yes |
-| `/orders/:id` | Order details | Yes |
+| Path            | Page                 | Login needed                        |
+| --------------- | -------------------- | ----------------------------------- |
+| `/`             | Product list         | No                                  |
+| `/products/:id` | Product details      | No (Add to cart asks you to log in) |
+| `/register`     | Registration         | No                                  |
+| `/login`        | Login                | No                                  |
+| `/cart`         | Cart                 | Yes                                 |
+| `/checkout`     | Checkout with Stripe | Yes                                 |
+| `/orders`       | Order history        | Yes                                 |
+| `/orders/:id`   | Order details        | Yes                                 |
 
 ## Build order
 
@@ -89,12 +89,12 @@ Each feature gets its own Git branch and is merged into `main` once it works, sa
 
 ## Milestones
 
-| Milestone | Tasks |
-|---|---|
-| Setup | 1 to 3 |
-| Accounts | 4 to 8 |
-| Shopping | 9 to 11 |
-| Paying | 12 and 13 |
+| Milestone         | Tasks     |
+| ----------------- | --------- |
+| Setup             | 1 to 3    |
+| Accounts          | 4 to 8    |
+| Shopping          | 9 to 11   |
+| Paying            | 12 and 13 |
 | Orders and launch | 14 and 15 |
 
 Rule: if it isn't on the feature list, it goes under Out of scope.

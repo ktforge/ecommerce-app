@@ -2,12 +2,12 @@
 
 How the full-stack app fits together, drawn before building it. Part One's diagrams (ERD, request flow, auth flow, checkout transaction) still apply to the server and live in ktforge/ecommerce-rest-api.
 
-| File | Shows |
-|---|---|
-| 01-architecture | The live setup (browser, one Render web service, Supabase, Stripe, GitHub) and the local setup while building |
-| 02-erd-changes | The database changes from Part One: new columns on users, orders, and products, plus the session table |
-| 03-github-login-flow | Every step of logging in with GitHub, from the button click to the header showing the username |
-| 04-stripe-checkout-flow | Paying with Stripe, and how the server checks the payment before it creates the order |
+| File                    | Shows                                                                                                         |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------- |
+| 01-architecture         | The live setup (browser, one Render web service, Supabase, Stripe, GitHub) and the local setup while building |
+| 02-erd-changes          | The database changes from Part One: new columns on users, orders, and products, plus the session table        |
+| 03-github-login-flow    | Every step of logging in with GitHub, from the button click to the header showing the username                |
+| 04-stripe-checkout-flow | Paying with Stripe, and how the server checks the payment before it creates the order                         |
 
 ## Why it's built this way
 
