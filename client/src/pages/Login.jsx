@@ -6,6 +6,7 @@ import {
   useSearchParams,
 } from "react-router-dom";
 import { apiFetch, API_URL } from "../api.js";
+import { useAuth } from "../context/auth.js";
 import "./AuthForm.css";
 
 function Login() {
@@ -19,6 +20,7 @@ function Login() {
   );
   const [loading, setLoading] = useState(false);
   const navigate = useNavigate();
+  const { setUser } = useAuth();
   const location = useLocation();
 
   // protected pages will send people here with the page they wanted (task 13)
@@ -34,10 +36,12 @@ function Login() {
     setError("");
     setLoading(true);
     try {
-      await apiFetch("/login", {
+      const loggedIn = await apiFetch("/login", {
         method: "POST",
         body: JSON.stringify(form),
       });
+      // header shows the name right away, no refresh needed
+      setUser(loggedIn);
       // replace so the back button doesn't land on the login form again
       navigate(from, { replace: true });
     } catch (err) {

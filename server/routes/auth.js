@@ -79,6 +79,12 @@ router.post("/logout", (req, res, next) => {
   });
 });
 
+// the client asks this on page load to find out who's logged in
+router.get("/auth/me", (req, res) => {
+  // passport fills req.user from the session cookie, or leaves it empty
+  res.json(req.user || null);
+});
+
 // sends the browser to github's approve screen
 router.get("/auth/github", passport.authenticate("github"));
 

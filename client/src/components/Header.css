@@ -55,3 +55,19 @@
 .header__actions a.button {
   color: #ffffff;
 }
+
+.header__user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+/* little purple circle before the name, like the wireframe */
+.header__user::before {
+  content: "";
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent-light);
+}

@@ -4,6 +4,8 @@ const cors = require("cors");
 
 const express = require("express");
 const session = require("express-session");
+// saves sessions in postgres instead of server memory
+const pgSession = require("connect-pg-simple")(session);
 const fs = require("fs");
 const path = require("path");
 const swaggerUi = require("swagger-ui-express");
@@ -19,6 +21,9 @@ const cartRouter = require("./routes/cart");
 const ordersRouter = require("./routes/orders");
 
 const app = express();
+
+// render sits in front of the app on https, so trust it for secure cookies
+app.set("trust proxy", 1);
 // use the PORT from the environment if there is one, otherwise 3000
 const PORT = process.env.PORT || 3000;
 
@@ -36,10 +41,18 @@ app.use(
 // sessions have to be set up before passport can use them
 app.use(
   session({
+    // a server restart no longer logs everyone out
+    store: new pgSession({ pool: db.pool, createTableIfMissing: true }),
     secret: process.env.SESSION_SECRET,
     resave: false,
     saveUninitialized: false,
-    cookie: { httpOnly: true, maxAge: 1000 * 60 * 60 * 24 },
+    cookie: {
+      httpOnly: true,
+      maxAge: 1000 * 60 * 60 * 24,
+      // https only on the live site, plain http is fine on localhost
+      secure: process.env.NODE_ENV === "production",
+      sameSite: "lax",
+    },
   }),
 );
 app.use(passport.initialize());

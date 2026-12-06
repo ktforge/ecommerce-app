@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { apiFetch } from "../api.js";
+import { useAuth } from "../context/auth.js";
 import "./AuthForm.css";
 
 function Register() {
@@ -9,6 +10,7 @@ function Register() {
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const navigate = useNavigate();
+  const { setUser } = useAuth();
 
   // each input's name matches a key in form, so one handler covers all of them
   const handleChange = (e) => {
@@ -21,10 +23,12 @@ function Register() {
     setError("");
     setLoading(true);
     try {
-      await apiFetch("/register", {
+      const newUser = await apiFetch("/register", {
         method: "POST",
         body: JSON.stringify(form),
       });
+      // header shows the name right away, no refresh needed
+      setUser(newUser);
       // the server already logged them in, so send them shopping
       navigate("/");
     } catch (err) {
