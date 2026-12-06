@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker>
+<marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker>
+<marker id="arrE" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+<marker id="arrS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16A34A"/></marker>
+</defs>
+<rect x="0" y="0" width="1280" height="900" rx="0" fill="#F6F7F8" stroke="none" stroke-width="1.5" />
+<text x="40" y="52" font-family="Inter, DejaVu Sans, sans-serif" font-size="26" fill="#1C1C1C" font-weight="700" text-anchor="start">08 · User flow</text>
+<rect x="60" y="120" width="180" height="64" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="150.0" y="149.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#1C1C1C" font-weight="700" text-anchor="middle">Product list</text>
+<text x="150.0" y="169.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="middle">/</text>
+<rect x="320" y="120" width="180" height="64" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="410.0" y="149.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#1C1C1C" font-weight="700" text-anchor="middle">Product details</text>
+<text x="410.0" y="169.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="middle">/products/:id</text>
+<rect x="580" y="120" width="180" height="64" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.5" />
+<text x="670.0" y="157.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#1C1C1C" font-weight="700" text-anchor="middle">Logged in?</text>
+<rect x="840" y="120" width="160" height="64" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="920.0" y="149.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#1C1C1C" font-weight="700" text-anchor="middle">Cart</text>
+<text x="920.0" y="169.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="middle">/cart</text>
+<rect x="1070" y="120" width="160" height="64" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="1150.0" y="149.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#1C1C1C" font-weight="700" text-anchor="middle">Checkout</text>
+<text x="1150.0" y="169.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="middle">/checkout</text>
+<rect x="580" y="320" width="180" height="64" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="670.0" y="349.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#1C1C1C" font-weight="700" text-anchor="middle">Log in</text>
+<text x="670.0" y="369.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="middle">/login</text>
+<rect x="320" y="320" width="180" height="64" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="410.0" y="349.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#1C1C1C" font-weight="700" text-anchor="middle">Register</text>
+<text x="410.0" y="369.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="middle">/register</text>
+<rect x="840" y="320" width="160" height="64" rx="10" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="5 4" />
+<text x="920.0" y="349.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#1C1C1C" font-weight="700" text-anchor="middle">GitHub</text>
+<text x="920.0" y="369.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="middle">approve access</text>
+<rect x="1070" y="320" width="160" height="64" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.5" />
+<text x="1150.0" y="357.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#1C1C1C" font-weight="700" text-anchor="middle">Stripe paid?</text>
+<rect x="1070" y="520" width="160" height="64" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="1150.0" y="549.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#1C1C1C" font-weight="700" text-anchor="middle">Order details</text>
+<text x="1150.0" y="569.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="middle">/orders/:id</text>
+<rect x="840" y="520" width="160" height="64" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="920.0" y="549.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#1C1C1C" font-weight="700" text-anchor="middle">Order history</text>
+<text x="920.0" y="569.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="middle">/orders</text>
+<rect x="60" y="520" width="180" height="64" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="150.0" y="549.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#1C1C1C" font-weight="700" text-anchor="middle">Header</text>
+<text x="150.0" y="569.0" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="middle">on every page</text>
+<polyline points="240,152 318,152" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arr)"/>
+<polyline points="500,152 578,152" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arr)"/>
+<polyline points="760,152 838,152" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrS)"/>
+<polyline points="1000,152 1068,152" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arr)"/>
+<polyline points="670,184 670,318" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrE)"/>
+<polyline points="580,342 502,342" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arr)"/>
+<polyline points="500,364 578,364" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arr)"/>
+<polyline points="760,342 838,342" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arr)"/>
+<polyline points="840,364 762,364" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arr)"/>
+<polyline points="730,320 730,250 900,250 900,186" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrS)"/>
+<polyline points="1150,184 1150,318" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arr)"/>
+<polyline points="1150,384 1150,518" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrS)"/>
+<polyline points="1070,342 1040,342 1040,210 1100,210 1100,186" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrE)"/>
+<polyline points="1070,552 1002,552" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arr)"/>
+<polyline points="240,536 838,536" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<polyline points="150,520 150,186" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<polyline points="240,570 400,570 400,386" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<polyline points="60,552 36,552 36,168 58,168" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arrE)"/>
+<rect x="60" y="720" width="1170" height="110" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<rect x="84" y="748" width="40" height="26" rx="6" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="136" y="766" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#1C1C1C" font-weight="400" text-anchor="start">Page in the app</text>
+<rect x="300" y="748" width="40" height="26" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.5" />
+<text x="352" y="766" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#1C1C1C" font-weight="400" text-anchor="start">Decision</text>
+<rect x="470" y="748" width="40" height="26" rx="6" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="5 4" />
+<text x="522" y="766" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#1C1C1C" font-weight="400" text-anchor="start">Outside site</text>
+<line x1="660" y1="761" x2="710" y2="761" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="722" y="766" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#1C1C1C" font-weight="400" text-anchor="start">Header link</text>
+<line x1="850" y1="761" x2="900" y2="761" stroke="#16A34A" stroke-width="1.5"/>
+<text x="912" y="766" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#1C1C1C" font-weight="400" text-anchor="start">Success path</text>
+<line x1="1030" y1="761" x2="1080" y2="761" stroke="#DC2626" stroke-width="1.5"/>
+<text x="1092" y="766" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#1C1C1C" font-weight="400" text-anchor="start">Error or exit</text>
+<text x="84" y="804" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#6B7280" font-weight="400" text-anchor="start">Cart, Checkout, and Orders all need a login. The server answers 401 when there's no session, and the app sends you to /login.</text>
+<rect x="260.56" y="128" width="36.88" height="19" rx="4" fill="#F6F7F8"/>
+<text x="279" y="140" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="600" text-anchor="middle">View</text>
+<rect x="497.04" y="128" width="83.92" height="19" rx="4" fill="#F6F7F8"/>
+<text x="539" y="140" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="600" text-anchor="middle">Add to cart</text>
+<rect x="783.92" y="128" width="30.160000000000004" height="19" rx="4" fill="#F6F7F8"/>
+<text x="799" y="140" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#16A34A" font-weight="600" text-anchor="middle">yes</text>
+<rect x="1002.12" y="128" width="63.760000000000005" height="19" rx="4" fill="#F6F7F8"/>
+<text x="1034" y="140" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="600" text-anchor="middle">Checkout</text>
+<rect x="639.56" y="228" width="23.44" height="19" rx="4" fill="#F6F7F8"/>
+<text x="658" y="240" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#DC2626" font-weight="600" text-anchor="end">no</text>
+<rect x="512.48" y="318" width="57.040000000000006" height="19" rx="4" fill="#F6F7F8"/>
+<text x="541" y="330" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="600" text-anchor="middle">Sign up</text>
+<rect x="480.24" y="390" width="117.52000000000001" height="19" rx="4" fill="#F6F7F8"/>
+<text x="539" y="402" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="600" text-anchor="middle">Already have one</text>
+<rect x="773.84" y="318" width="50.32000000000001" height="19" rx="4" fill="#F6F7F8"/>
+<text x="799" y="330" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="600" text-anchor="middle">GitHub</text>
+<rect x="769.12" y="390" width="63.760000000000005" height="19" rx="4" fill="#F6F7F8"/>
+<text x="801" y="402" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="600" text-anchor="middle">callback</text>
+<rect x="752.88" y="224" width="124.24000000000001" height="19" rx="4" fill="#F6F7F8"/>
+<text x="815" y="236" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#16A34A" font-weight="600" text-anchor="middle">back to that page</text>
+<rect x="1157" y="248" width="30.160000000000004" height="19" rx="4" fill="#F6F7F8"/>
+<text x="1162" y="260" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="600" text-anchor="start">Pay</text>
+<rect x="1157" y="448" width="30.160000000000004" height="19" rx="4" fill="#F6F7F8"/>
+<text x="1162" y="460" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#16A34A" font-weight="600" text-anchor="start">yes</text>
+<rect x="926.92" y="288" width="104.08000000000001" height="19" rx="4" fill="#F6F7F8"/>
+<text x="1026" y="300" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#DC2626" font-weight="600" text-anchor="end">no: show error</text>
+<rect x="1017.56" y="528" width="36.88" height="19" rx="4" fill="#F6F7F8"/>
+<text x="1036" y="540" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="600" text-anchor="middle">Back</text>
+<rect x="514.84" y="512" width="50.32000000000001" height="19" rx="4" fill="#F6F7F8"/>
+<text x="540" y="524" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="600" text-anchor="middle">Orders</text>
+<rect x="157" y="388" width="110.80000000000001" height="19" rx="4" fill="#F6F7F8"/>
+<text x="162" y="400" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="600" text-anchor="start">Products / logo</text>
+<rect x="407" y="458" width="57.040000000000006" height="19" rx="4" fill="#F6F7F8"/>
+<text x="412" y="470" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="600" text-anchor="start">Sign up</text>
+<rect x="41" y="288" width="57.040000000000006" height="19" rx="4" fill="#F6F7F8"/>
+<text x="46" y="300" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#DC2626" font-weight="600" text-anchor="start">Log out</text>
+<text x="1248" y="878" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" text-anchor="end">E-Commerce App · wireframes</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxYTVmZjIzMS1iYmNiLTRiOGItOTI0ZS02MjdmYWFiMDBiZGQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaITyNdrOyL6r3+HIHTTxhyEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxMzQwNWE4Ny02ZmQ0LTRlYWMtODkyZS01ZDMyZjM2ZjdiZGFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoVihVRFkAvFmuS8faCO4g3wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg6ECaID5Xv61Av2XjAqMNOCNddBYwOWoT88jj9nGFJNmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCNu5M7DWXJCir3IRG4l5SYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMcsO4siELHo19KGENQul5tdQf7hcg5evF+mIvWrqdtFZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTmdZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjFhNWZmMjMxLWJiY2ItNGI4Yi05MjRlLTYyN2ZhYWIwMGJkZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmRjMThjZTFkLWJjZjktNDlkZi05ZmY0LTE1MTU2YTFiNjZkM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDoQJogPle/rUC/ZeMCow04I110FjA5ahPzyOP2cYUk2aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggmFqzJgBDkOU36ZKumXz4LV42+m3WCodq6BbycKMpLPGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggfy4S/fuoaBZzuxSEXO3XZXCNj/v6OGpy71ODGm6M+510Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQH350zAAKv2uYOew9bauHpFe8KT6hu+e4haWllhQG9UaSUXYoHDOwnx7SRtcM6Zz0ET4aseJPlJKsDGlgoBKDok=</c2pa:manifest></metadata></svg>

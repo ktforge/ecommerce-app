@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1010" viewBox="0 0 1280 1010" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker>
+<marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker>
+<marker id="arrE" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+<marker id="arrS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16A34A"/></marker>
+</defs>
+<rect x="0" y="0" width="1280" height="1010" rx="0" fill="#F6F7F8" stroke="none" stroke-width="1.5" />
+<text x="40" y="52" font-family="Inter, DejaVu Sans, sans-serif" font-size="26" fill="#1C1C1C" font-weight="700" text-anchor="start">01 · Product list (desktop)</text>
+<rect x="40" y="80" width="1200" height="890" rx="12" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<rect x="40" y="80" width="1200" height="40" rx="12" fill="#EEF0F2" stroke="none" stroke-width="1.5" />
+<rect x="40" y="108" width="1200" height="12" rx="0" fill="#EEF0F2" stroke="none" stroke-width="1.5" />
+<circle cx="60" cy="100" r="6" fill="#F87171" stroke="none" stroke-width="1.5"/>
+<circle cx="78" cy="100" r="6" fill="#FBBF24" stroke="none" stroke-width="1.5"/>
+<circle cx="96" cy="100" r="6" fill="#34D399" stroke="none" stroke-width="1.5"/>
+<rect x="130" y="89" width="1020" height="22" rx="11" fill="#FFFFFF" stroke="none" stroke-width="1.5" />
+<text x="144" y="105" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="start">localhost:5173/</text>
+<rect x="41" y="120" width="1198" height="64" rx="0" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<rect x="65" y="138" width="28" height="28" rx="7" fill="#7C3AED" stroke="none" stroke-width="1.5" />
+<text x="105" y="158" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" fill="#1C1C1C" font-weight="700" text-anchor="start">KT Forge Store</text>
+<text x="301" y="158" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" fill="#1C1C1C" font-weight="600" text-anchor="start">Products</text>
+<text x="391" y="158" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" fill="#6B7280" font-weight="600" text-anchor="start">Orders</text>
+<rect x="1123" y="134" width="92" height="36" rx="8" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="1169.0" y="156.68" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#1C1C1C" font-weight="600" text-anchor="middle">Log out</text>
+<circle cx="1009" cy="152" r="14" fill="#EDE9FE" stroke="none" stroke-width="1.5"/>
+<text x="1029" y="157" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" fill="#1C1C1C" font-weight="600" text-anchor="start">ktforge</text>
+<path d="M953,144 h4 l3,12 h14 l3,-9 h-18" fill="none" stroke="#1C1C1C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="962" cy="161" r="2" fill="#1C1C1C" stroke="none" stroke-width="1.5"/>
+<circle cx="973" cy="161" r="2" fill="#1C1C1C" stroke="none" stroke-width="1.5"/>
+<circle cx="978" cy="141" r="9" fill="#7C3AED" stroke="none" stroke-width="1.5"/>
+<text x="978" y="145" font-family="Inter, DejaVu Sans, sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<text x="80" y="236" font-family="Inter, DejaVu Sans, sans-serif" font-size="28" fill="#1C1C1C" font-weight="700" text-anchor="start">Products</text>
+<text x="80" y="264" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" fill="#6B7280" font-weight="400" text-anchor="start">8 products</text>
+<rect x="80" y="290" width="262" height="300" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<rect x="92" y="302" width="238" height="150" rx="8" fill="#E5E7EB" stroke="none" stroke-width="1.5" />
+<line x1="104" y1="314" x2="318" y2="440" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="318" y1="314" x2="104" y2="440" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="96" y="482" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" fill="#1C1C1C" font-weight="700" text-anchor="start">Wireless Earbuds</text>
+<text x="96" y="506" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#6B7280" font-weight="400" text-anchor="start">Bluetooth earbuds with a chargin...</text>
+<text x="96" y="546" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" fill="#1C1C1C" font-weight="700" text-anchor="start">$49.99</text>
+<rect x="242" y="526" width="84" height="34" rx="8" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="284.0" y="547.68" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#1C1C1C" font-weight="600" text-anchor="middle">View</text>
+<rect x="366" y="290" width="262" height="300" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<rect x="378" y="302" width="238" height="150" rx="8" fill="#E5E7EB" stroke="none" stroke-width="1.5" />
+<line x1="390" y1="314" x2="604" y2="440" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="604" y1="314" x2="390" y2="440" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="382" y="482" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" fill="#1C1C1C" font-weight="700" text-anchor="start">USB-C Charger</text>
+<text x="382" y="506" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#6B7280" font-weight="400" text-anchor="start">30W fast charger</text>
+<text x="382" y="546" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" fill="#1C1C1C" font-weight="700" text-anchor="start">$19.99</text>
+<rect x="528" y="526" width="84" height="34" rx="8" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="570.0" y="547.68" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#1C1C1C" font-weight="600" text-anchor="middle">View</text>
+<rect x="652" y="290" width="262" height="300" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<rect x="664" y="302" width="238" height="150" rx="8" fill="#E5E7EB" stroke="none" stroke-width="1.5" />
+<line x1="676" y1="314" x2="890" y2="440" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="890" y1="314" x2="676" y2="440" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="668" y="482" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" fill="#1C1C1C" font-weight="700" text-anchor="start">Mechanical Keyboard</text>
+<text x="668" y="506" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#6B7280" font-weight="400" text-anchor="start">Tactile switches with backlight</text>
+<text x="668" y="546" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" fill="#1C1C1C" font-weight="700" text-anchor="start">$89.99</text>
+<rect x="814" y="526" width="84" height="34" rx="8" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="856.0" y="547.68" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#1C1C1C" font-weight="600" text-anchor="middle">View</text>
+<rect x="938" y="290" width="262" height="300" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<rect x="950" y="302" width="238" height="150" rx="8" fill="#E5E7EB" stroke="none" stroke-width="1.5" />
+<line x1="962" y1="314" x2="1176" y2="440" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="1176" y1="314" x2="962" y2="440" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="954" y="482" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" fill="#1C1C1C" font-weight="700" text-anchor="start">Hoodie</text>
+<text x="954" y="506" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#6B7280" font-weight="400" text-anchor="start">Heavyweight cotton hoodie</text>
+<text x="954" y="546" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" fill="#1C1C1C" font-weight="700" text-anchor="start">$39.99</text>
+<rect x="1100" y="526" width="84" height="34" rx="8" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="1142.0" y="547.68" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#1C1C1C" font-weight="600" text-anchor="middle">View</text>
+<rect x="80" y="610" width="262" height="300" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<rect x="92" y="622" width="238" height="150" rx="8" fill="#E5E7EB" stroke="none" stroke-width="1.5" />
+<line x1="104" y1="634" x2="318" y2="760" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="318" y1="634" x2="104" y2="760" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="96" y="802" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" fill="#1C1C1C" font-weight="700" text-anchor="start">Running Shoes</text>
+<text x="96" y="826" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#6B7280" font-weight="400" text-anchor="start">Lightweight daily trainers</text>
+<text x="96" y="866" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" fill="#1C1C1C" font-weight="700" text-anchor="start">$74.99</text>
+<rect x="242" y="846" width="84" height="34" rx="8" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="284.0" y="867.68" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#1C1C1C" font-weight="600" text-anchor="middle">View</text>
+<rect x="366" y="610" width="262" height="300" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<rect x="378" y="622" width="238" height="150" rx="8" fill="#E5E7EB" stroke="none" stroke-width="1.5" />
+<line x1="390" y1="634" x2="604" y2="760" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="604" y1="634" x2="390" y2="760" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="382" y="802" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" fill="#1C1C1C" font-weight="700" text-anchor="start">Desk Lamp</text>
+<text x="382" y="826" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#6B7280" font-weight="400" text-anchor="start">LED lamp with three brightness l...</text>
+<text x="382" y="866" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" fill="#1C1C1C" font-weight="700" text-anchor="start">$29.99</text>
+<rect x="528" y="846" width="84" height="34" rx="8" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="570.0" y="867.68" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#1C1C1C" font-weight="600" text-anchor="middle">View</text>
+<rect x="652" y="610" width="262" height="300" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<rect x="664" y="622" width="238" height="150" rx="8" fill="#E5E7EB" stroke="none" stroke-width="1.5" />
+<line x1="676" y1="634" x2="890" y2="760" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="890" y1="634" x2="676" y2="760" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="668" y="802" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" fill="#1C1C1C" font-weight="700" text-anchor="start">Coffee Mug</text>
+<text x="668" y="826" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#6B7280" font-weight="400" text-anchor="start">12 oz ceramic mug</text>
+<text x="668" y="866" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" fill="#1C1C1C" font-weight="700" text-anchor="start">$12.99</text>
+<rect x="814" y="846" width="84" height="34" rx="8" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="856.0" y="867.68" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#1C1C1C" font-weight="600" text-anchor="middle">View</text>
+<rect x="938" y="610" width="262" height="300" rx="10" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<rect x="950" y="622" width="238" height="150" rx="8" fill="#E5E7EB" stroke="none" stroke-width="1.5" />
+<line x1="962" y1="634" x2="1176" y2="760" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="1176" y1="634" x2="962" y2="760" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="954" y="802" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" fill="#1C1C1C" font-weight="700" text-anchor="start">JavaScript Guide</text>
+<text x="954" y="826" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#6B7280" font-weight="400" text-anchor="start">Beginner friendly JavaScript book</text>
+<text x="954" y="866" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" fill="#1C1C1C" font-weight="700" text-anchor="start">$24.99</text>
+<rect x="1100" y="846" width="84" height="34" rx="8" fill="#FFFFFF" stroke="#D0D4D9" stroke-width="1.5" />
+<text x="1142.0" y="867.68" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" fill="#1C1C1C" font-weight="600" text-anchor="middle">View</text>
+<text x="1248" y="988" font-family="Inter, DejaVu Sans, sans-serif" font-size="12" fill="#6B7280" text-anchor="end">E-Commerce App · wireframes</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjYzE5OGZmYi02NmJiLTRlNjgtYmM5Yi1hODljNmVkZmQyM2MAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPjip01yP2kxVP6gZMdtggoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkMWU4OTliOC1mYTNhLTQ2NmQtOWM5Ny1mYjI2Nzk1MjA1MTNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNonLICIvl5a2dy9jL4M/jbKQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggseClevttWDZqSUxHCZh+j2ZbXnTvd3baIEjInOkd1LqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJwW8MYPHpVcHXDs5PcmnUwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIIeOXqxOln39drPd7QdMj3IAGfhrjdFNWpviJqJhZiNSZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTKhZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmNjMTk4ZmZiLTY2YmItNGU2OC1iYzliLWE4OWM2ZWRmZDIzYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmY2NmMwMTZlLWE0ZDEtNDQwNi05YWU0LThmZDIwMmRhNmY0ZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCx4KV6+21YNmpJTEcJmH6PZltedO93dtogSMic6R3UuqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggUUJUrStBcnpln4B0hkrEyrMxN1LYK5NLm+uCUsJAPJ6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggLzyBanK0AGoxR7lkTkDMzuQT4Uj7tdqLBsIMuESq4uJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPkquqOSo3QOgr3uBAG4Earpd3eBj9Gv77KRqzzFLxUuBsUefqEqbbM5GgfnG3kXkMtmr8hvZk/57C1UpgRJyQg=</c2pa:manifest></metadata></svg>
