@@ -13,6 +13,7 @@ tags:
   - name: Users
   - name: Cart
   - name: Orders
+  - name: Checkout
 
 paths:
   /register:
@@ -373,15 +374,26 @@ paths:
           schema:
             type: integer
             example: 1
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [paymentIntentId]
+              properties:
+                paymentIntentId:
+                  type: string
+                  example: pi_3abc123
       responses:
         "201":
-          description: Order placed, cart emptied
+          description: Order placed and paid, cart emptied
           content:
             application/json:
               schema:
                 $ref: "#/components/schemas/Order"
         "400":
-          description: Cart is empty
+          description: Cart is empty, or the payment didn't succeed or doesn't match the total
           content:
             application/json:
               schema:
@@ -393,11 +405,37 @@ paths:
         "404":
           description: Cart not found
         "409":
-          description: Not enough stock for one of the items
+          description: Not enough stock, or the payment was already used
           content:
             application/json:
               schema:
                 $ref: "#/components/schemas/Error"
+
+  /checkout/create-payment-intent:
+    post:
+      tags: [Checkout]
+      summary: Start a Stripe payment for the total of your cart
+      # the amount comes from the database, see docs/diagrams/04-stripe-checkout-flow
+      security:
+        - cookieAuth: []
+      responses:
+        "200":
+          description: Client secret for Stripe Elements and the cart total
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  clientSecret:
+                    type: string
+                    example: pi_123_secret_456
+                  total:
+                    type: number
+                    example: 115.97
+        "400":
+          description: Cart is empty
+        "401":
+          description: Not logged in
 
   /orders:
     get:

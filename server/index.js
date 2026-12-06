@@ -19,6 +19,7 @@ const usersRouter = require("./routes/users");
 const requireLogin = require("./middleware/requireLogin");
 const cartRouter = require("./routes/cart");
 const ordersRouter = require("./routes/orders");
+const checkoutRouter = require("./routes/checkout");
 
 const app = express();
 
@@ -72,6 +73,9 @@ app.use("/api/cart", requireLogin, cartRouter);
 
 // orders belong to a user, so login is required
 app.use("/api/orders", requireLogin, ordersRouter);
+
+// starting a payment needs a logged in user with a cart
+app.use("/api/checkout", requireLogin, checkoutRouter);
 
 // turns openapi.yaml into a live docs page at /api-docs
 const openapiDoc = YAML.parse(

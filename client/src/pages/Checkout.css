@@ -1,0 +1,100 @@
+.checkout {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.checkout h1 {
+  font-size: 28px;
+}
+
+.checkout h2 {
+  margin: 0 0 16px;
+  font-size: 16px;
+}
+
+.checkout__summary,
+.checkout__payment {
+  margin-bottom: 20px;
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.checkout__summary ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* item name on the left, price on the right */
+.checkout__summary li,
+.checkout__total {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 14px;
+}
+
+.checkout__summary li span:first-child {
+  color: var(--muted);
+}
+
+.checkout__total {
+  margin-top: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-size: 16px;
+}
+
+.checkout__total strong {
+  font-size: 18px;
+}
+
+.checkout__note {
+  margin: 16px 0;
+  font-size: 12px;
+  font-style: italic;
+  color: var(--muted);
+}
+
+.checkout__pay {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+}
+
+.checkout__pay:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.checkout__error {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #fee2e2;
+  color: var(--error);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.checkout__back {
+  display: block;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.checkout__empty {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.checkout__loading {
+  height: 260px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  background: #e5e7eb;
+  animation: pulse 1.2s ease-in-out infinite;
+}

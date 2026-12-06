@@ -1,6 +1,7 @@
 const express = require("express");
 const db = require("../db");
 const { getOrderWithItems } = require("../db/orders");
+const stripe = require("../config/stripe");
 
 const router = express.Router();
 
@@ -175,6 +176,26 @@ router.delete("/:cartId/items/:productId", async (req, res) => {
 
 // POST /cart/1/checkout: every step succeeds together or none of them happen
 router.post("/:cartId/checkout", async (req, res) => {
+  const { paymentIntentId } = req.body;
+  if (typeof paymentIntentId !== "string") {
+    return res.status(400).json({ error: "paymentIntentId is required" });
+  }
+
+  // ask stripe directly, so nobody can fake a paid order from the browser
+  let paymentIntent;
+  try {
+    paymentIntent = await stripe.paymentIntents.retrieve(paymentIntentId);
+  } catch {
+    return res.status(400).json({ error: "Payment not found" });
+  }
+  if (
+    paymentIntent.status !== "succeeded" ||
+    paymentIntent.metadata.cartId !== String(req.cart.id) ||
+    paymentIntent.metadata.userId !== String(req.user.id)
+  ) {
+    return res.status(400).json({ error: "Payment didn't go through" });
+  }
+
   // a transaction needs one connection for all its queries, not the shared pool
   const client = await db.pool.connect();
 
@@ -210,9 +231,19 @@ router.post("/:cartId/checkout", async (req, res) => {
         items.reduce((sum, item) => sum + item.price * item.quantity, 0) * 100,
       ) / 100;
 
+    // the cart can't have changed since the payment was made
+    if (Math.round(total * 100) !== paymentIntent.amount) {
+      await client.query("ROLLBACK");
+      return res
+        .status(400)
+        .json({ error: "Payment doesn't match the cart total" });
+    }
+
     const { rows } = await client.query(
-      "INSERT INTO orders (user_id, total) VALUES ($1, $2) RETURNING *",
-      [req.user.id, total],
+      `INSERT INTO orders (user_id, total, status, stripe_payment_id)
+       VALUES ($1, $2, 'paid', $3)
+       RETURNING *`,
+      [req.user.id, total, paymentIntent.id],
     );
     const order = rows[0];
 
@@ -245,6 +276,12 @@ router.post("/:cartId/checkout", async (req, res) => {
   } catch (err) {
     // anything failed, so undo every step above
     await client.query("ROLLBACK");
+    // 23505 is postgres for a unique value that already exists
+    if (err.code === "23505") {
+      return res
+        .status(409)
+        .json({ error: "This payment was already used for an order" });
+    }
     throw err;
   } finally {
     // always hand the connection back to the pool

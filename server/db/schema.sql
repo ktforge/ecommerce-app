@@ -52,7 +52,10 @@ CREATE TABLE orders (
   id SERIAL PRIMARY KEY,
   user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
   total NUMERIC(10, 2) NOT NULL CHECK (total >= 0),
+  -- pending until stripe confirms, then paid
   status VARCHAR(20) NOT NULL DEFAULT 'pending',
+  -- the stripe payment that paid for this order
+  stripe_payment_id VARCHAR(255) UNIQUE,
   created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 
