@@ -23,8 +23,10 @@ function Login() {
   const { setUser } = useAuth();
   const location = useLocation();
 
-  // protected pages will send people here with the page they wanted (task 13)
+  // protected pages and Add to cart send people here with the page they wanted
   const from = location.state?.from || "/";
+  // only set when a protected page or Add to cart sent them here
+  const sentHere = Boolean(location.state?.from);
 
   // same trick as register: input name matches the key in form
   const handleChange = (e) => {
@@ -57,6 +59,9 @@ function Login() {
         <h1>Log in</h1>
 
         {error && <p className="auth__error">{error}</p>}
+        {!error && sentHere && (
+          <p className="auth__info">Please log in to continue.</p>
+        )}
 
         <label>
           Username

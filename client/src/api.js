@@ -13,6 +13,10 @@ export async function apiFetch(path, options = {}) {
   const data = await res.json().catch(() => null);
 
   if (!res.ok) {
+    // a 401 anywhere but the login form means the session ran out
+    if (res.status === 401 && path !== "/login") {
+      window.dispatchEvent(new Event("unauthorized"));
+    }
     // the api sends { error: "..." }, so show that message
     throw new Error(data?.error || "Something went wrong");
   }

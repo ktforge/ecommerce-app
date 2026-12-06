@@ -1,12 +1,10 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { useAuth } from "../context/auth.js";
 import { useCart } from "../context/cart.js";
 import { formatPrice } from "../utils/format.js";
 import "./Cart.css";
 
 function Cart() {
-  const { user, checking } = useAuth();
   const { cart, updateItem, removeItem } = useCart();
   const [error, setError] = useState("");
 
@@ -19,23 +17,6 @@ function Cart() {
       setError(err.message);
     }
   };
-
-  if (checking) return null;
-
-  // task 13 swaps this for an automatic redirect
-  if (!user) {
-    return (
-      <div className="cart__empty">
-        <h1>Your cart</h1>
-        <p>
-          <Link to="/login" state={{ from: "/cart" }}>
-            Log in
-          </Link>{" "}
-          to see your cart.
-        </p>
-      </div>
-    );
-  }
 
   if (!cart) return <div className="cart__loading" />;
 

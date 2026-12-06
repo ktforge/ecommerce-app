@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import { Elements } from "@stripe/react-stripe-js";
 import { loadStripe } from "@stripe/stripe-js";
 import { apiFetch } from "../api.js";
-import { useAuth } from "../context/auth.js";
 import { useCart } from "../context/cart.js";
 import { formatPrice } from "../utils/format.js";
 import CheckoutForm from "../components/CheckoutForm.jsx";
@@ -24,7 +23,6 @@ const appearance = {
 };
 
 function Checkout() {
-  const { user, checking } = useAuth();
   const { cart } = useCart();
   const [clientSecret, setClientSecret] = useState("");
   const [error, setError] = useState("");
@@ -33,7 +31,7 @@ function Checkout() {
 
   // new payment whenever the total changes, so stripe always charges what's in the cart
   useEffect(() => {
-    if (!user || total === 0) return;
+    if (total === 0) return;
     let ignore = false;
     apiFetch("/checkout/create-payment-intent", { method: "POST" })
       .then((data) => {
@@ -45,24 +43,7 @@ function Checkout() {
     return () => {
       ignore = true;
     };
-  }, [user, total]);
-
-  if (checking) return null;
-
-  // task 13 swaps this for an automatic redirect
-  if (!user) {
-    return (
-      <div className="checkout__empty">
-        <h1>Checkout</h1>
-        <p>
-          <Link to="/login" state={{ from: "/checkout" }}>
-            Log in
-          </Link>{" "}
-          to check out.
-        </p>
-      </div>
-    );
-  }
+  }, [total]);
 
   if (!cart) return <div className="checkout__loading" />;
 

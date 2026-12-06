@@ -112,3 +112,14 @@
   font-size: 15px;
   text-align: center;
 }
+
+/* purple note when a protected page sent them here */
+.auth__info {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--accent-light);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+}

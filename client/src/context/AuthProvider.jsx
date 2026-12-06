@@ -16,6 +16,13 @@ function AuthProvider({ children }) {
       .finally(() => setChecking(false));
   }, []);
 
+  // api.js fires "unauthorized" on any 401, so drop the user and let ProtectedRoute send them to log in
+  useEffect(() => {
+    const handleUnauthorized = () => setUser(null);
+    window.addEventListener("unauthorized", handleUnauthorized);
+    return () => window.removeEventListener("unauthorized", handleUnauthorized);
+  }, []);
+
   return (
     <AuthContext.Provider value={{ user, setUser, checking }}>
       {children}
