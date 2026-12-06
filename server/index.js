@@ -1,5 +1,6 @@
 // loads the variables from .env into process.env
 require("dotenv").config();
+const cors = require("cors");
 
 const express = require("express");
 const session = require("express-session");
@@ -24,6 +25,14 @@ const PORT = process.env.PORT || 3000;
 // lets routes read json request bodies
 app.use(express.json());
 
+// lets the react dev server on port 5173 call this api and send its cookie
+app.use(
+  cors({
+    origin: process.env.CLIENT_URL,
+    credentials: true,
+  }),
+);
+
 // sessions have to be set up before passport can use them
 app.use(
   session({
@@ -36,20 +45,20 @@ app.use(
 app.use(passport.initialize());
 app.use(passport.session());
 
-// /register, /login, /logout
-app.use(authRouter);
+// /api/register, /api/login, /api/logout
+app.use("/api", authRouter);
 
 // browsing is public, no login needed
-app.use("/products", productsRouter);
+app.use("/api/products", productsRouter);
 
 // every /users route needs a logged in session
-app.use("/users", requireLogin, usersRouter);
+app.use("/api/users", requireLogin, usersRouter);
 
 // carts belong to a user, so login is required
-app.use("/cart", requireLogin, cartRouter);
+app.use("/api/cart", requireLogin, cartRouter);
 
 // orders belong to a user, so login is required
-app.use("/orders", requireLogin, ordersRouter);
+app.use("/api/orders", requireLogin, ordersRouter);
 
 // turns openapi.yaml into a live docs page at /api-docs
 const openapiDoc = YAML.parse(

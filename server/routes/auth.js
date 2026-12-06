@@ -8,7 +8,7 @@ const router = express.Router();
 // the columns we send back, never password_hash
 const USER_FIELDS = "id, username, email, first_name, last_name, created_at";
 
-router.post("/register", async (req, res) => {
+router.post("/register", async (req, res, next) => {
   const { username, email, password, first_name, last_name } = req.body;
 
   // all three are required, matching NewUser in openapi.yaml
@@ -16,6 +16,13 @@ router.post("/register", async (req, res) => {
     return res
       .status(400)
       .json({ error: "Username, email, and password are required" });
+  }
+
+  // matches the "at least 8 characters" hint on the sign up form
+  if (password.length < 8) {
+    return res
+      .status(400)
+      .json({ error: "Password must be at least 8 characters" });
   }
 
   // stop duplicates before hashing so we don't waste the work
@@ -38,7 +45,11 @@ router.post("/register", async (req, res) => {
     [username, email, passwordHash, first_name, last_name],
   );
 
-  res.status(201).json(rows[0]);
+  // log them in right away so they don't have to sign in after signing up
+  req.login(rows[0], (err) => {
+    if (err) return next(err);
+    res.status(201).json(rows[0]);
+  });
 });
 
 router.post("/login", (req, res, next) => {
