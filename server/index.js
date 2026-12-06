@@ -90,16 +90,30 @@ app.use(
   }),
 );
 
-// quick check that the server is up
-app.get("/", (req, res) => {
-  res.send("E-commerce API is running");
-});
+// quick check that the server is up, only while developing since the live site serves react at /
+if (process.env.NODE_ENV !== "production") {
+  app.get("/", (req, res) => {
+    res.send("E-commerce API is running");
+  });
+}
 
 // confirms the app can talk to postgres
 app.get("/health", async (req, res) => {
   const { rows } = await db.query("SELECT COUNT(*) FROM products");
   res.json({ status: "ok", products: Number(rows[0].count) });
 });
+
+// on the live site, express also serves the built react app from client/dist
+if (process.env.NODE_ENV === "production") {
+  const clientDist = path.join(__dirname, "../client/dist");
+  app.use(express.static(clientDist));
+
+  // react router pages like /cart don't exist as files, so send index.html and let react pick the page
+  app.use((req, res, next) => {
+    if (req.method !== "GET" || req.path.startsWith("/api")) return next();
+    res.sendFile(path.join(clientDist, "index.html"));
+  });
+}
 
 // any error a route throws ends up here instead of crashing the server
 app.use((err, req, res, next) => {

@@ -3,8 +3,14 @@ const { Pool, types } = require("pg");
 // NUMERIC (type 1700) comes back as a string by default, so turn it into a number
 types.setTypeParser(1700, (value) => parseFloat(value));
 
-// pg reads PGHOST, PGUSER, PGPASSWORD and the rest from .env on its own
-const pool = new Pool();
+// render gives one DATABASE_URL for supabase, locally pg reads PGHOST and the rest from .env
+const pool = process.env.DATABASE_URL
+  ? new Pool({
+      connectionString: process.env.DATABASE_URL,
+      // supabase only accepts encrypted connections
+      ssl: { rejectUnauthorized: false },
+    })
+  : new Pool();
 
 // every route runs sql through this one function
 module.exports = {

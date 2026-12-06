@@ -1,0 +1,9 @@
+{
+  "name": "ecommerce-app",
+  "private": true,
+  "description": "KT Forge Store: full-stack e-commerce app with React, Express, PostgreSQL, and Stripe",
+  "scripts": {
+    "build": "npm install --prefix server && npm install --include=dev --prefix client && npm run build --prefix client",
+    "start": "npm start --prefix server"
+  }
+}
