@@ -1,0 +1,57 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  height: 64px;
+  padding: 0 24px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* purple square from the wireframes */
+.header__mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  background: var(--accent);
+}
+
+.header__nav,
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* pushes cart and login over to the right edge */
+.header__actions {
+  margin-left: auto;
+}
+
+.header__nav a,
+.header__actions a {
+  font-weight: 600;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+/* NavLink adds the active class to the current page's link */
+.header__nav a.active,
+.header__actions a.active {
+  color: var(--text);
+}
+
+/* keeps Sign up white on purple instead of muted gray */
+.header__actions a.button {
+  color: #ffffff;
+}
