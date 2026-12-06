@@ -1,0 +1,40 @@
+.product-list__title {
+  margin: 0;
+  font-size: 28px;
+}
+
+.product-list__count {
+  margin: 6px 0 24px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* fits as many 240px+ cards per row as there's room for: 4 on desktop, 1 on a phone */
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.product-list__skeleton {
+  height: 320px;
+  border-radius: 10px;
+  background: #e5e7eb;
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+/* fades the placeholders in and out while loading */
+@keyframes pulse {
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.product-list__error {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.product-list__error p {
+  color: var(--muted);
+}

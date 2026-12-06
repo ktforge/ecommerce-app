@@ -453,6 +453,9 @@ components:
         category:
           type: string
           example: Electronics
+        image_url:
+          type: string
+          example: /images/products/wireless-earbuds.svg
     UserUpdate:
       type: object
       # every field is optional, only send what changes

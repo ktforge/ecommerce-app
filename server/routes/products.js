@@ -5,7 +5,7 @@ const router = express.Router();
 
 // shared by both routes, joins in the category name
 const PRODUCT_SELECT = `
-  SELECT p.id, p.name, p.description, p.price, p.stock, p.category_id, c.name AS category
+  SELECT p.id, p.name, p.description, p.price, p.stock, p.category_id, p.image_url, c.name AS category
   FROM products p
   LEFT JOIN categories c ON c.id = p.category_id
 `;

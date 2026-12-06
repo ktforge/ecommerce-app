@@ -28,6 +28,8 @@ CREATE TABLE products (
   stock INTEGER NOT NULL DEFAULT 0 CHECK (stock >= 0),
   -- if a category gets deleted, its products stay but lose the category
   category_id INTEGER REFERENCES categories(id) ON DELETE SET NULL,
+  -- path to the product picture in the client's public folder
+  image_url TEXT,
   created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 

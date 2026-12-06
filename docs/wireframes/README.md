@@ -18,7 +18,7 @@ Sketches of every page before building the React client. The data comes from the
 
 - `Layout`: `Header` on every page, then the current page
 - `Header`: logo, Products and Orders links, cart icon with a count, username and Log out (or Log in and Sign up when logged out), menu button on mobile
-- `ProductList` and `Product`: the grid and each product card
+- `ProductList` and `ProductCard`: the grid and each product card
 - `ProductDetail`: one product with quantity and Add to cart
 - `RegisterForm` and `LoginForm`, plus a `GitHubButton`
 - `Cart` and `CartItem`: rows with quantity buttons and Remove
